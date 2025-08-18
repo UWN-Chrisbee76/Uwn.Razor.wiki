@@ -1,0 +1,4 @@
+- If Font Awesome is not available, there will be no icons on buttons, links, etc.
+- Tooltips are only available if Bootstrap 5.x is also available
+- Toasts are only available if Bootstrap 5.x is also available
+- If no Bootstrap is available, components that can be rendered without Bootstrap will do so, but will look plain
