@@ -11,7 +11,7 @@ A Razor Class Library for re-usable components, and Bootstrap wrappers.
 |**Publisher**|UltimateWisdom.Net
 |**License**|MIT License
 
-## Quick Start
+## Index
 
 - [[Getting Started]]
 - Components
