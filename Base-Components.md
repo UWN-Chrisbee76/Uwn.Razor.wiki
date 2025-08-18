@@ -1,4 +1,3 @@
-# Base Components
 These are the abstract components that form the base of all other (specific) components provided by the library.  
 Properties are inherited down to derived components.
 
@@ -10,7 +9,7 @@ Whenever you encounter a `ChildContent` property, the component accepts embedded
 ```
 Here, the `button` is the `ChildContent` of `UwnRoot`.
 
-## UwnRoot
+# UwnRoot
 This is the root component under which all other Uwn.Razor components must be placed.  
 It inherits its Settings to all child components.
 
@@ -22,7 +21,7 @@ It inherits its Settings to all child components.
 |ChildContent|`RenderFragment`|Inner content of the component
 |Settings|`UwnSettings`|The settings for this component, and all its children
 
-## UwnComponentBase
+# UwnComponentBase
 Abstract component that all other Uwn.Razor components are based on.
 
 **Namespace**: Uwn.Razor.Components  
@@ -34,7 +33,7 @@ Abstract component that all other Uwn.Razor components are based on.
 |Id|`string`|(Optional) ID for the main HTML element of the component
 |IsVisible|`bool`|(Optional) Determines if the component is visible (default = `True`)
 
-## UwnComponentWithRouteBase
+# UwnComponentWithRouteBase
 Abstract component that provides Route-related properties.
 
 **Namespace**: Uwn.Razor.Components  
