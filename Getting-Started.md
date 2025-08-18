@@ -9,4 +9,6 @@
 	1. In `@code`, add `protected UwnSettings UwnSettings { get; set; } = new();`
 	1. In `OnInitialized`, initialize `UwnSettings`
 
+Now you can use the Uwn.Razor components in any .razor component that is hosted inside `UwnRoot`.
+
 **For more detailed information, see [[Examples]].**
