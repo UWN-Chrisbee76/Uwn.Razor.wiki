@@ -9,13 +9,13 @@ Whenever you encounter a `ChildContent` property, the component accepts embedded
 ```
 Here, the `p` element is the `ChildContent` of `ModalDialog`.
 
-## AddNewButton
+# AddNewButton
 A link with the visual style of a "Add new" button.
 
 **Namespace**: Uwn.Razor.Components.Bootstrap.Links  
 **Inherits**: UwnComponentWithRouteBase
 
-## ExternalLink
+# ExternalLink
 A link that indicates that the linked content is on an external site.
 
 **Namespace**: Uwn.Razor.Components.Bootstrap.Links  
@@ -27,7 +27,7 @@ A link that indicates that the linked content is on an external site.
 |ChildContent|`RenderFragment`|Inner content of the component
 |Href|`string`|href for the link element
 
-## ModalDialog
+# ModalDialog
 A modal dialog.
 
 **Namespace**: Uwn.Razor.Components.Bootstrap.Modals  
@@ -46,7 +46,7 @@ A modal dialog.
 |OnOkCommand|`EventCallback<String>`|(Optional) Callback for the "OK" command
 |OkCommandParameter|`string`|(Optional) Parameter for the OnOkCommand callback
 
-## Pagination
+# Pagination
 A pagination nav bar.
 
 **Namespace**: Uwn.Razor.Components.Bootstrap.Navs  
@@ -59,7 +59,7 @@ A pagination nav bar.
 |MaximumNumberOfLinks|`int`|The maximum number of page links to show in the bar (default = 11)
 |OnPageSelected|`EventCallback<int>`|Callback for the selection of a page
 
-## Table
+# Table
 Tables for various purposes.
 
 **Namespace**: Uwn.Razor.Components.Bootstrap.Tables  
@@ -75,7 +75,7 @@ _Sub-content, which inherits 'Purpose' from the main Table_
 - TableBody
 - TableFoot
 
-## Toast
+# Toast
 A configurable toast message.
 
 **Namespace**: Uwn.Razor.Components.Bootstrap.Toasts  
@@ -96,7 +96,7 @@ A configurable toast message.
 _Sub-content, based on Toast_
 - SuccessToast - for indicating success
 
-## Tooltip
+# Tooltip
 Provides a tooltip.
 
 **Namespace**: Uwn.Razor.Components.Bootstrap  
@@ -109,7 +109,7 @@ Provides a tooltip.
 |Content|`string`|Determines the content (title) of the tooltip
 |ContentIsHtml|`bool`|Determines if the content is HTML (default = `False`)
 
-## WaitIndicator
+# WaitIndicator
 Provides a wait indicator - either inline, or fullscreen.
 
 **Namespace**: Uwn.Razor.Components.Bootstrap  
