@@ -1,4 +1,3 @@
-# Bootstrap-based Components
 These are components based on Bootstrap.  
 If Bootstrap is not available in your Web App, many of these components are automatically rendered as plain HTML alternatives.
 
