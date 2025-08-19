@@ -66,7 +66,7 @@ Tables for various purposes.
 **Inherits**: UwnComponentBase
 
 |Property|Type|Description
-|--|--
+|--|--|--
 |ChildContent|`RenderFragment`|Inner content of the table
 |Purpose|`TablePurposes`|Determines the table´s purpose
 
