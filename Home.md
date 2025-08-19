@@ -18,5 +18,6 @@ A Razor Class Library for re-usable components, and Bootstrap wrappers.
   - [[Base Components]]
   - [[Bootstrap-based Components]]
   - [[Common Components]]
+- [[Localization]]
 - [[Examples]]
 - [[Limitations]]
