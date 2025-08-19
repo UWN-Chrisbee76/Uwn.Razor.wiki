@@ -36,11 +36,11 @@ A modal dialog.
 |Property|Type|Description
 |--|--|--
 |ChildContent|`RenderFragment`|Inner content of the modal
-|FullscreenMode|`ModalFullscreenModes`|Determines the fullscreen mode of the modal (default = `None`)
+|FullscreenMode|`ModalFullscreenMode`|Determines the fullscreen mode of the modal (default = `None`)
 |IsAnimated|`bool`|Determines if the modal is animated (default = `True`)
 |IsCentered|`bool`|Determines if the modal is centered (default = `True`)
 |IsScrollable|`bool`|Determines if the modal is scrollable (default = `True`)
-|Size|`ModalSizes`|Determines the size of the modal (default = `Default`)
+|Size|`ModalSize`|Determines the size of the modal (default = `Default`)
 |Title|`string`|(Optional) title for the modal
 |HasOkCommand|`bool`|Determines if the modal has an "OK" button (default = `True`)
 |OnOkCommand|`EventCallback<String>`|(Optional) Callback for the "OK" command
@@ -68,7 +68,7 @@ Tables for various purposes.
 |Property|Type|Description
 |--|--|--
 |ChildContent|`RenderFragment`|Inner content of the table
-|Purpose|`TablePurposes`|Determines the table´s purpose
+|Purpose|`TablePurpose`|Determines the table´s purpose
 
 _Sub-content, which inherits 'Purpose' from the main Table_
 - TableHead
