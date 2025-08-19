@@ -1,14 +1,5 @@
-- Getting Started
-  - [[Examples/Getting Started]]
-- Bootstrap-based Components
-  - [[Examples/AddNewButton]]
-  - [[Examples/ExternalLink]]
-  - [[Examples/ModalDialog]]
-  - [[Examples/Pagination]]
-  - [[Examples/Table]]
-  - [[Examples/Toast]]
-  - [[Examples/Tooltip]]
-  - [[Examples/WaitIndicator]]
-- Common Components
-  - [[Examples/EditLink]]
-  - [[Examples/GoBackLink]]
+# Getting Started
+
+# Component Examples
+
+For examples of each component, how to use it, and what it offers, visit the demo website.
