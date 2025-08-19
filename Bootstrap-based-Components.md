@@ -84,7 +84,7 @@ A configurable toast message.
 |Property|Type|Description
 |--|--|--
 |Style|`Styles`|Determines the style of the toast (default = `None`)
-|Position|`Positions`|Determines the position of the toast (default = `None`)
+|Position|`Position`|Determines the position of the toast (default = `None`)
 |Icon|`string`|(Optional) Icon to show on the toast
 |Header|`string`|(Optional) The toast´s header
 |Content|`string`|(Optional) The toast´s content
@@ -105,7 +105,7 @@ Provides a tooltip.
 |Property|Type|Description
 |--|--|--
 |ChildContent|`RenderFragment`|Inner content of the tooltip
-|Placement|`Placements`|Determines the placement of the tooltip
+|Placement|`Placement`|Determines the placement of the tooltip
 |Content|`string`|Determines the content (title) of the tooltip
 |ContentIsHtml|`bool`|Determines if the content is HTML (default = `False`)
 
