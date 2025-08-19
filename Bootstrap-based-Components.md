@@ -83,7 +83,7 @@ A configurable toast message.
 
 |Property|Type|Description
 |--|--|--
-|Style|`Styles`|Determines the style of the toast (default = `None`)
+|Style|`Style`|Determines the style of the toast (default = `None`)
 |Position|`Position`|Determines the position of the toast (default = `None`)
 |Icon|`string`|(Optional) Icon to show on the toast
 |Header|`string`|(Optional) The toast´s header
