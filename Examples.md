@@ -60,5 +60,5 @@ These injections should be in your "_Imports.razor" file; the object name does n
 
 # Component Examples
 
-For examples of each component, how to use it, and what it offers, visit the demo website:
+For examples of each component, how to use it, and what it offers, visit the demo website:  
 https://razor-demo.ultimatewisdom.net/
